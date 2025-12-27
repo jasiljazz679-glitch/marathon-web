@@ -1,0 +1,35 @@
+:root {
+  --daycard-bg: #b6ff00;
+  --daycard-number: #7d53ff;
+  --daycard-month: #ffffff;
+  --daycard-time: #ffffff;
+}
+
+.day-card {
+  background: var(--daycard-bg);
+  padding: 44px;
+  border-radius: 20px;
+  width: 100%;
+  text-align: left;
+  font-family: "DM Sans", sans-serif;
+}
+
+.day-number {
+  font-size: 92px;
+  font-weight: 800;
+  color: var(--daycard-number);
+  line-height: 1;
+}
+
+.day-month {
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--daycard-month);
+}
+
+.day-time {
+  font-size: 24px;
+  color: var(--daycard-time);
+  opacity: 0.8;
+  margin-top: 6px;
+}

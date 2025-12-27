@@ -1,0 +1,78 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap');
+
+/* ROOT COLORS */
+:root {
+  /* Brand */
+  --color-primary: #2563eb;
+
+  /* Neutrals */
+  --color-white: #f5fdf1;
+  --color-gray-100: #f9fafb;
+  --color-gray-200: #e5e7eb;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+
+  /* UI */
+  --radius-md: 10px;
+}
+
+/* GLOBAL */
+* {
+  font-family: "DM Sans", sans-serif;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-gray-200);
+  margin-bottom: 20px;
+  border-radius: var(--radius-md);
+}
+
+
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  position: relative; 
+  padding: 18px;
+}
+
+
+.logo {
+  flex: 0 0 auto;
+}
+
+.logoNav {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+
+.nav-links {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 58px;
+}
+
+
+.nav-link {
+  font-size: 21px;
+  font-weight: 500;
+  color: var(--color-gray-700);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--color-primary);
+}
